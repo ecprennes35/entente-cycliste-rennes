@@ -343,3 +343,28 @@
 .visibilite-img:hover {
   transform: scale(1.03); /* Un zoom très léger, pas 1.05 comme j'avais mis */
 }
+/* === EN-TÊTE COMMUN (logo + titre) === */
+.site-logo {
+  height: 120px;
+  width: auto;
+}
+
+.site-header-spacer {
+  width: 120px;
+}
+
+@media (max-width: 767.98px) {
+  header.site-header {
+    padding: 1rem !important;
+  }
+
+  header.site-header .site-logo {
+    height: 64px;
+  }
+
+  header.site-header .site-title {
+    font-size: 1.35rem;
+    line-height: 1.25;
+    margin-left: 0.75rem;
+  }
+}
