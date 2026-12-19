@@ -7,12 +7,14 @@
   
   <meta property="og:title" content="ECPR - Entente Cycliste du Pays de Rennes">
   <meta property="og:description" content="Découvrez notre projet sportif U17 et U19 réunissant 7 clubs d'Ille-et-Vilaine pour la compétition cycliste au plus haut niveau.">
-  <meta property="og:image" content="https://ecprennes35.github.io/entente-cycliste-rennes/logos/logo_ecpr.png">
+  <meta property="og:image" content="https://entente-cycliste-rennes.fr/logos/logo_ecpr.png">
   <meta property="og:url" content="https://entente-cycliste-rennes.fr/">
   <meta property="og:type" content="website">
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
   <title>ECPR - Entente Cycliste du Pays de Rennes</title>
+  <link rel="canonical" href="https://entente-cycliste-rennes.fr/">
   <link rel="icon" type="image/webp" href="logos/logo_ecpr.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
   
@@ -41,13 +43,13 @@
 <body>
   
   <!-- HEADER -->
-  <header class="text-white p-4" style="background-color: #a90005;">
+  <header class="site-header text-white p-4" style="background-color: #a90005;">
     <div class="d-flex justify-content-between align-items-center container">
-      <div><img src="logos/logo_ecpr.png" alt="Logo ECPR" style="height:120px;"></div>
+      <div><img src="logos/logo_ecpr.png" alt="Logo ECPR" class="site-logo"></div>
       <div class="flex-grow-1 text-center">
-        <h1 class="mb-0 display-4 fw-bold text-uppercase text-white">Entente Cycliste <br> du Pays de Rennes</h1>
+        <p class="site-title mb-0 display-4 fw-bold text-uppercase text-white">Entente Cycliste <br> du Pays de Rennes</p>
       </div>
-      <div style="width:120px;"></div>
+      <div class="site-header-spacer d-none d-md-block"></div>
     </div>
   </header>
 
@@ -75,7 +77,7 @@
   <!-- BANNIÈRE D'ACCUEIL -->
   <section class="hero-banner d-flex align-items-center justify-content-center text-center text-white">
     <div class="container">
-      <h2 class="display-3 fw-bold mb-4">La Force du Collectif</h2>
+      <h1 class="display-3 fw-bold mb-4">La Force du Collectif</h1>
       <p id="slogan" class="lead text-white fw-bold fs-2 slogan-text"></p>
       <div class="d-flex justify-content-center gap-3 mt-5 flex-wrap">
         <a href="projet.html" class="btn btn-danger btn-lg px-4 py-2">Découvrir le projet</a>
@@ -92,7 +94,7 @@
     <div class="row align-items-center mb-4 bg-white p-4 rounded shadow-sm border-start border-danger border-4">
       <div class="col-md-5 text-center mb-4 mb-md-0">
         <!-- Vidéo avec lecture automatique silencieuse et playsinline -->
-        <video controls autoplay muted loop playsinline class="shadow-sm" style="max-height: 450px; border-radius: 12px; max-width: 100%;">
+        <video controls autoplay muted loop playsinline preload="metadata" poster="videos/reel_maillot_poster.webp" class="shadow-sm" style="max-height: 450px; border-radius: 12px; max-width: 100%;">
           <source src="videos/reel_maillot.mp4" type="video/mp4">
           Votre navigateur ne supporte pas la lecture de vidéos.
         </video>
@@ -109,19 +111,18 @@
     <!-- MODULE DE PAIEMENT HELLOASSO -->
     <div class="card shadow border-0 mb-5" style="border-radius: 12px; overflow: hidden; background-color: #fff;">
       <iframe 
-        id="haWidget" 
+        id="haWidget" title="Formulaire de participation HelloAsso" loading="lazy" 
         allowtransparency="true" 
         scrolling="auto" 
         src="https://www.helloasso.com/associations/entente-cycliste-du-pays-de-rennes/collectes/votre-nom-sur-notre-maillot-ecrivons-l-histoire-ensemble/widget" 
-        style="width: 100%; height: 750px; border: none;"
-        sandbox="allow-scripts allow-same-origin allow-forms allow-top-navigation allow-popups">
+        style="width: 100%; height: 750px; border: none;">
       </iframe>
     </div>
   </section>
 
   <!-- SECTION PRÉSENTATION CLASSIQUE -->
   <section class="container my-5 bg-white py-5">
-    <div class="row align-items-center g-5">
+    <div class="row align-items-center g-4 g-md-5">
       <div class="col-md-6 px-4">
         <h2 class="mb-4 fw-bold text-uppercase" style="color: #a90005;">Unir nos forces en Bretagne</h2>
         <p class="lead text-dark fw-bold">
@@ -133,7 +134,7 @@
         <a href="clubs.html" class="btn btn-dark mt-3 px-4">Voir les 7 clubs fondateurs</a>
       </div>
       <div class="col-md-6 text-center">
-        <img src="images/maillot_ecpr.webp" alt="Nouveau maillot cycliste ECPR 2026" class="img-fluid visibilite-img" style="max-height: 450px;">
+        <img loading="lazy" decoding="async" src="images/maillot_ecpr.webp" alt="Nouveau maillot cycliste ECPR 2026" class="img-fluid visibilite-img" style="max-height: 450px;">
       </div>
     </div>
 
@@ -141,10 +142,10 @@
       <div class="col-12 text-center">
         <h3 class="mb-4 fw-bold text-uppercase" style="color: #1a1a1a;">L'équipe au complet</h3>
         
-        <img src="images/photo_equipe.webp" alt="Tous les coureurs de l'ECPR" class="img-fluid rounded shadow-lg" style="width: 100%; max-height: 600px; object-fit: cover; object-position: center top;">
+        <img loading="lazy" decoding="async" src="images/photo_equipe.webp" alt="Tous les coureurs de l'ECPR" class="img-fluid rounded shadow-lg" style="width: 100%; max-height: 600px; object-fit: cover; object-position: center top;">
         
         <p class="mt-2 text-muted" style="font-size: 0.9rem;">
-          <a href="https://victorraultd0fb.myportfolio.com/" target="_blank" class="text-decoration-none fw-bold" style="color: #a90005;">
+          <a href="https://victorraultd0fb.myportfolio.com/" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-bold" style="color: #a90005;">
             Merci à Victor Rault pour la photo
           </a>
         </p>
@@ -177,7 +178,7 @@
             <div>
               <h5 class="card-title fw-bold" style="color: #1a1a1a;">Cyclisme. L'EC Pays de Rennes prête à découvrir le Trophée Bobet</h5>
               <p class="card-text text-muted small mb-2">Premiers tours de roues en compétition pour nos U19...</p>
-              <a href="https://www.ouest-france.fr/sport/cyclisme/cyclisme-lec-pays-de-rennes-prete-a-decouvrir-le-trophee-bobet-u19-96068bee-1c7a-11f1-8354-21bcba10414b" target="_blank" class="text-decoration-none fw-bold" style="color: #a90005;">Lire l'article sur Ouest-France</a>
+              <a href="https://www.ouest-france.fr/sport/cyclisme/cyclisme-lec-pays-de-rennes-prete-a-decouvrir-le-trophee-bobet-u19-96068bee-1c7a-11f1-8354-21bcba10414b" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-bold" style="color: #a90005;">Lire l'article sur Ouest-France</a>
             </div>
 
           </div>
@@ -191,10 +192,10 @@
   <section class="text-center p-5 bg-light border-top">
     <h3 class="fw-bold mb-4 text-uppercase">Ils soutiennent le projet</h3>
     <div class="d-flex justify-content-center align-items-center gap-5 flex-wrap">
-      <a href="https://www.malo.fr/" target="_blank" title="Visiter le site de Malo"><img src="logos/yaourtmalo.webp" alt="Sponsor Malo" style="height: 80px; object-fit: contain;"></a>
-      <a href="https://www.mbamutuelle.com/" target="_blank" title="Visiter le site de M.B.A Mutuelle"><img src="logos/MBA.webp" alt="Sponsor MBA Mutuelle" style="height: 80px; object-fit: contain;"></a>
-      <a href="https://www.century21dreano.com/" target="_blank" title="Visiter le site de Century 21 Dréano Immobilier"><img src="logos/century21.webp" alt="Sponsor Century 21 Dréano Immobilier" style="height: 80px; object-fit: contain;"></a>
-      <a href="https://www.podiocom.com/" target="_blank" title="Visiter le site de Podiocom"><img src="logos/podiocom.webp" alt="Sponsor Podiocom" style="height: 80px; object-fit: contain;"></a>
+      <a href="https://www.malo.fr/" target="_blank" rel="noopener noreferrer" title="Visiter le site de Malo"><img loading="lazy" decoding="async" src="logos/yaourtmalo.webp" alt="Sponsor Malo" style="height: 80px; object-fit: contain;"></a>
+      <a href="https://www.mbamutuelle.com/" target="_blank" rel="noopener noreferrer" title="Visiter le site de M.B.A Mutuelle"><img loading="lazy" decoding="async" src="logos/MBA.webp" alt="Sponsor MBA Mutuelle" style="height: 80px; object-fit: contain;"></a>
+      <a href="https://www.century21dreano.com/" target="_blank" rel="noopener noreferrer" title="Visiter le site de Century 21 Dréano Immobilier"><img loading="lazy" decoding="async" src="logos/century21.webp" alt="Sponsor Century 21 Dréano Immobilier" style="height: 80px; object-fit: contain;"></a>
+      <a href="https://www.podiocom.com/" target="_blank" rel="noopener noreferrer" title="Visiter le site de Podiocom"><img loading="lazy" decoding="async" src="logos/podiocom.webp" alt="Sponsor Podiocom" style="height: 80px; object-fit: contain;"></a>
     </div>
     <div class="mt-5">
       <a href="nospartenaires.html" class="btn btn-outline-dark px-4">Voir tous nos partenaires</a>
@@ -209,17 +210,19 @@
     </div>
     <p>&copy; 2026 Entente Cycliste du Pays de Rennes (ECPR) - Tous droits réservés.</p>
     <p class="fs-4 mb-0">
-      <a href="https://www.instagram.com/ecpaysderennes" target="_blank" class="text-white mx-2 text-decoration-none" aria-label="Instagram ECPR"><img src="logos/logoinsta.webp" alt="" style="height:25px;"></a>
-      <a href="https://www.facebook.com/profile.php?id=61585619027082" target="_blank" class="text-white mx-2 text-decoration-none" aria-label="Facebook ECPR"><img src="logos/logofa.webp" alt="" style="height:25px;"></a>
+      <a href="https://www.instagram.com/ecpaysderennes" target="_blank" rel="noopener noreferrer" class="text-white mx-2 text-decoration-none" aria-label="Instagram ECPR"><img loading="lazy" decoding="async" src="logos/logoinsta.webp" alt="" style="height:25px;"></a>
+      <a href="https://www.facebook.com/profile.php?id=61585619027082" target="_blank" rel="noopener noreferrer" class="text-white mx-2 text-decoration-none" aria-label="Facebook ECPR"><img loading="lazy" decoding="async" src="logos/logofa.webp" alt="" style="height:25px;"></a>
     </p>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
-      const currentPage = window.location.pathname.split("/").pop() || "index.html";
+      // Normalise "/", "/index" et "/index.html" vers "index" (GitHub Pages sert les URL sans .html)
+      const normalize = p => (p.split("/").pop() || "index").replace(/\.html$/, "");
+      const currentPage = normalize(window.location.pathname);
       document.querySelectorAll(".nav-link").forEach(link => {
-        if (link.getAttribute("href") === currentPage || (currentPage === "" && link.getAttribute("href") === "index.html")) { 
+        if (normalize(link.getAttribute("href")) === currentPage) { 
           link.classList.add("active"); 
         } else { 
           link.classList.remove("active"); 
