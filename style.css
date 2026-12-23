@@ -284,3 +284,11 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* === FIN DE LA COLLECTE MAILLOT (fin-collecte.js) ===
+   Jusqu'au 31 décembre 2026 : le message de remerciement [data-apres-collecte] est masqué.
+   À partir du 1er janvier 2027 : la campagne et le lien Boutique [data-collecte] sont masqués. */
+html:not(.collecte-terminee) [data-apres-collecte],
+.collecte-terminee [data-collecte] {
+  display: none !important;
+}
