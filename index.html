@@ -115,15 +115,18 @@
       </div>
     </div>
 
-    <!-- MODULE DE PAIEMENT HELLOASSO -->
+    <!-- MODULE DE PAIEMENT HELLOASSO : chargé seulement au clic (helloasso.js), lien direct en secours -->
     <div class="card shadow border-0 mb-5" style="border-radius: 12px; overflow: hidden; background-color: #fff;">
-      <iframe 
-        id="haWidget" title="Formulaire de participation HelloAsso" loading="lazy" 
-        allowtransparency="true" 
-        scrolling="auto" 
-        src="https://www.helloasso.com/associations/entente-cycliste-du-pays-de-rennes/collectes/votre-nom-sur-notre-maillot-ecrivons-l-histoire-ensemble/widget" 
-        style="width: 100%; height: 750px; border: none;">
-      </iframe>
+      <div data-ha-src="https://www.helloasso.com/associations/entente-cycliste-du-pays-de-rennes/collectes/votre-nom-sur-notre-maillot-ecrivons-l-histoire-ensemble/widget">
+        <div class="js-ha-intro text-center p-4 p-md-5">
+          <h3 class="h4 fw-bold mb-3">Participer à la collecte</h3>
+          <p class="text-muted mx-auto mb-4" style="max-width: 600px;">Le formulaire de paiement est fourni par HelloAsso. En l'affichant, vous vous connectez aux serveurs de HelloAsso, qui peut déposer ses propres cookies (voir notre <a href="confidentialite.html" class="link-dark">politique de confidentialité</a>).</p>
+          <button type="button" class="btn btn-danger btn-lg px-4 js-ha-load" hidden><i class="fas fa-lock me-2" aria-hidden="true"></i>Afficher le formulaire</button>
+        </div>
+        <p class="text-center border-top py-3 px-3 mb-0">
+          <a href="https://www.helloasso.com/associations/entente-cycliste-du-pays-de-rennes/collectes/votre-nom-sur-notre-maillot-ecrivons-l-histoire-ensemble" target="_blank" rel="noopener noreferrer" class="fw-bold" style="color: #a90005;">Participer directement sur HelloAsso<span class="visually-hidden"> (nouvel onglet)</span><i class="fas fa-arrow-up-right-from-square ms-2" aria-hidden="true"></i></a>
+        </p>
+      </div>
     </div>
   </section>
 
@@ -250,5 +253,6 @@
       setInterval(() => { i = (i + 1) % slogans.length; showSlogan(slogans[i]); }, 3500);
   </script>
   <script src="video-autoplay.js"></script>
+  <script src="helloasso.js"></script>
 </body>
 </html>
