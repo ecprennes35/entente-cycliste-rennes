@@ -108,6 +108,18 @@
   border-color: #b71c1c !important;
 }
 
+/* Bouton contour rouge (clubs) : rouge ECPR au lieu du rouge Bootstrap
+   #dc3545, dont le contraste sur fond gris clair (4,3:1) était sous le minimum de 4,5:1 */
+.btn-outline-danger {
+  --bs-btn-color: #a90005;
+  --bs-btn-border-color: #a90005;
+  --bs-btn-hover-bg: #a90005;
+  --bs-btn-hover-border-color: #a90005;
+  --bs-btn-active-bg: #a90005;
+  --bs-btn-active-border-color: #a90005;
+  --bs-btn-focus-shadow-rgb: 169, 0, 5;
+}
+
 /* === CARTES === */
 .card {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -248,7 +260,7 @@
 
 .responsable-nom {
   font-size: 0.95rem;
-  color: #6c757d;
+  color: #5c636a; /* contraste 5,7:1 sur le fond de la carte (#6c757d : 4,4:1, insuffisant) */
   text-transform: uppercase;
 }
 
